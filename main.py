@@ -101,7 +101,7 @@ def NG(b,s,dp,a,be,pl,nc):
   TT[bytes(b)+bytes((s,))]=(dp,bst,fl,bmv)
  return bst
 def CH(b,s,nc,budget):
- global ND,HD;ND=0;HD=budget*2;ms=GM(b,s)
+ global ND,HD;ND=0;HD=budget*3;ms=GM(b,s)
  if len(ms)==1:return ms[0]
  bmv=ms[0];dp=1
  while dp<=30:
